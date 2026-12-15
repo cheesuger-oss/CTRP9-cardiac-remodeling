@@ -1,0 +1,112 @@
+cell_type	gene	present
+T cells	CD28	TRUE
+T cells	CD3D	TRUE
+T cells	CD3G	TRUE
+T cells	CD5	TRUE
+T cells	CD6	TRUE
+T cells	CHRM3-AS2	FALSE
+T cells	CTLA4	TRUE
+T cells	FLT3LG	TRUE
+T cells	ICOS	TRUE
+T cells	MAL	TRUE
+T cells	MGC40069	FALSE
+T cells	PBX4	TRUE
+T cells	SIRPG	TRUE
+T cells	THEMIS	TRUE
+T cells	TNFRSF25	TRUE
+T cells	TRAT1	TRUE
+CD8 T cells	CD8B	TRUE
+Cytotoxic lymphocytes	CD8A	TRUE
+Cytotoxic lymphocytes	EOMES	TRUE
+Cytotoxic lymphocytes	FGFBP2	TRUE
+Cytotoxic lymphocytes	GNLY	TRUE
+Cytotoxic lymphocytes	KLRC3	TRUE
+Cytotoxic lymphocytes	KLRC4	TRUE
+Cytotoxic lymphocytes	KLRD1	TRUE
+B lineage	BANK1	TRUE
+B lineage	CD19	TRUE
+B lineage	CD22	TRUE
+B lineage	CD79A	TRUE
+B lineage	CR2	FALSE
+B lineage	FCRL2	TRUE
+B lineage	IGKC	TRUE
+B lineage	MS4A1	TRUE
+B lineage	PAX5	TRUE
+NK cells	CD160	TRUE
+NK cells	KIR2DL1	FALSE
+NK cells	KIR2DL3	FALSE
+NK cells	KIR2DL4	TRUE
+NK cells	KIR3DL1	FALSE
+NK cells	KIR3DS1	FALSE
+NK cells	NCR1	TRUE
+NK cells	PTGDR	TRUE
+NK cells	SH2D1B	TRUE
+Monocytic lineage	ADAP2	TRUE
+Monocytic lineage	CSF1R	TRUE
+Monocytic lineage	FPR3	TRUE
+Monocytic lineage	KYNU	TRUE
+Monocytic lineage	PLA2G7	TRUE
+Monocytic lineage	RASSF4	TRUE
+Monocytic lineage	TFEC	TRUE
+Myeloid dendritic cells	CD1A	TRUE
+Myeloid dendritic cells	CD1B	TRUE
+Myeloid dendritic cells	CD1E	TRUE
+Myeloid dendritic cells	CLEC10A	TRUE
+Myeloid dendritic cells	CLIC2	TRUE
+Myeloid dendritic cells	WFDC21P	FALSE
+Neutrophils	CA4	TRUE
+Neutrophils	CEACAM3	TRUE
+Neutrophils	CXCR1	TRUE
+Neutrophils	CXCR2	TRUE
+Neutrophils	CYP4F3	TRUE
+Neutrophils	FCGR3B	TRUE
+Neutrophils	HAL	TRUE
+Neutrophils	KCNJ15	TRUE
+Neutrophils	MEGF9	TRUE
+Neutrophils	SLC25A37	TRUE
+Neutrophils	STEAP4	TRUE
+Neutrophils	TECPR2	TRUE
+Neutrophils	TLE3	TRUE
+Neutrophils	TNFRSF10C	TRUE
+Neutrophils	VNN3	FALSE
+Endothelial cells	ACVRL1	TRUE
+Endothelial cells	APLN	TRUE
+Endothelial cells	BCL6B	TRUE
+Endothelial cells	BMP6	TRUE
+Endothelial cells	BMX	TRUE
+Endothelial cells	CDH5	TRUE
+Endothelial cells	CLEC14A	TRUE
+Endothelial cells	DIPK2B	TRUE
+Endothelial cells	EDN1	TRUE
+Endothelial cells	ADGRL4	TRUE
+Endothelial cells	EMCN	TRUE
+Endothelial cells	ESAM	TRUE
+Endothelial cells	ESM1	TRUE
+Endothelial cells	FAM124B	TRUE
+Endothelial cells	HECW2	TRUE
+Endothelial cells	HHIP	TRUE
+Endothelial cells	KDR	TRUE
+Endothelial cells	MMRN1	TRUE
+Endothelial cells	MMRN2	TRUE
+Endothelial cells	MYCT1	TRUE
+Endothelial cells	PALMD	TRUE
+Endothelial cells	PEAR1	TRUE
+Endothelial cells	PGF	TRUE
+Endothelial cells	PLXNA2	TRUE
+Endothelial cells	PTPRB	TRUE
+Endothelial cells	ROBO4	TRUE
+Endothelial cells	C	FALSE
+Endothelial cells	SHANK3	FALSE
+Endothelial cells	SHE	TRUE
+Endothelial cells	TEK	TRUE
+Endothelial cells	TIE1	TRUE
+Endothelial cells	VEPH1	TRUE
+Endothelial cells	VWF	TRUE
+Fibroblasts	COL1A1	TRUE
+Fibroblasts	COL3A1	TRUE
+Fibroblasts	COL6A1	TRUE
+Fibroblasts	COL6A2	TRUE
+Fibroblasts	DCN	TRUE
+Fibroblasts	GREM1	TRUE
+Fibroblasts	PAMR1	TRUE
+Fibroblasts	TAGLN	TRUE

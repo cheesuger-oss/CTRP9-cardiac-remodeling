@@ -1,0 +1,48 @@
+{
+  "LV_unique_codes": 313,
+  "RV_by_group": {
+    "NF": 29,
+    "RVF": 35,
+    "pRV": 78
+  },
+  "SV_columns": 21,
+  "after_code_exclusion": {
+    "NF": 28,
+    "RVF": 32,
+    "pRV": 73
+  },
+  "exact_by_LV_label": {
+    "Idiopathic Dilated CMP Left Ventricle": 8,
+    "Non-failing Left Ventricle": 1
+  },
+  "exact_by_RV_label": {
+    "NF": 1,
+    "RVF": 3,
+    "pRV": 5
+  },
+  "exact_code_matches": 9,
+  "fibroblast_marker_overlap_with_shared": [],
+  "fibroblast_markers": [
+    "COL1A1",
+    "COL3A1",
+    "COL6A1",
+    "COL6A2",
+    "DCN",
+    "GREM1",
+    "PAMR1",
+    "TAGLN"
+  ],
+  "library_pool_counts": [
+    71,
+    71
+  ],
+  "matched_list_failed_DESeq2_convergence": [],
+  "run_counts": [
+    5,
+    137
+  ],
+  "shared_symbols": 11,
+  "single_nucleus_also_in_RV": 11,
+  "single_nucleus_matching_LV_code": 0,
+  "study_codes": "Match whole RV sample_name to LV first whitespace-delimited token, case sensitive. No subject identity inferred."
+}

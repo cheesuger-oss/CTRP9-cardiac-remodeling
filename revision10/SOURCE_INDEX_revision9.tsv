@@ -1,0 +1,55 @@
+path	bytes	sha256	provenance	role
+analysis/GSE219101_KO_reanalysis/quantification_comparison.tsv	1170	28f13aba14f2fce744087464d43a6a4eba3e756525d0746e27116768fc0e8d71	retained	Figure 6 source for extraction
+analysis/ecm_followup/1_LV.tsv	42122	d2c41bb785f39fd766d57f2892e601183099bdc5fa6ffe209d2b4cebe0506343	retained	Table S14 or Figure 4 input
+analysis/ecm_followup/1_RV.tsv	2117	0663ba56d7a3ffc2bb263335e59d5728f1911d6b42440c355f40e6671527ab61	retained	Table S14 or Figure 4 input
+analysis/ecm_followup/1_compare.tsv	844	7f3bbe0393176315dcf83204a566a25cf57e499eab1c41070cdf454e68444ccc	retained	Table S14 or Figure 4 input
+analysis/ecm_followup/1_gene.tsv	4685	c5fa62703b70e80e7779770f38ec8be8ec350c83df03d9049f2ea8cb811df742	retained	Table S14 or Figure 4 input
+analysis/ecm_followup/2_models.tsv	952	cda5aa4528f47ea7a51e4e5c677ecfcaca4e2947512b013729755260b7aee126	retained	Figure S10 or S11
+analysis/ecm_followup/2_samples.tsv	35542	0acd2d29a321002b18fc770a784815ee57931ed3bd1923c5a86ec33310f7bbe8	retained	Figure S10 or S11
+analysis/ecm_followup/3_pathways.tsv	9605	f807a5c405f003f26ccdd14158a8f2d19b9c1ab33a6110cb9181a8aac3d37668	retained	Figure 6 source for extraction
+analysis/ecm_specificity/animal.tsv	2501	228f56d7af7778c413030f001b0a8109bdb98e843a7162de8a968d92cdfea8e6	retained	Figure 6 source for extraction
+analysis/ecm_specificity/individual.tsv	1036	fb8f83e14b0fbc130669c230f1b2d6420a1e850b61c5fa191db9894545a85617	retained	Figure 6 source for extraction
+analysis/external_validation/GSE345646/results/C1QTNF9_celltype_localization.tsv	915	69c047fe838c212556d98e6f284aa4329348d4db352e1c24cc3c09df2e5bda55	retained	Figure S10 or S11
+analysis/jmcc_fig5_final/forest/plot.tsv	296	a0aeb521f1a9418d4d90af16ffa0b52968243d557d08669006a40c6f937879bf	added	Figure 5, forest also used in Figure 1
+analysis/jmcc_fig5_final/stats/loo.tsv	8905	681f39f7ba966aa5cd910fdc175df020b70bee91d5994617c5a18d77f07df655	added	Figure 5, forest also used in Figure 1
+analysis/jmcc_fig5_final/stats/plot.tsv	9195	878cef707f569308fb1c6f25793fd3216681155696533e16e9764a6aa007f897	added	Figure 5, forest also used in Figure 1
+analysis/jmcc_recheck/convergence.tsv	692	007c0c0d827e73e6a50addd2755fd26c80acc5d1ed374d2ecee91d94c1a90bb0	retained	Figure S10 or S11
+analysis/jmcc_recheck/membership.tsv	3279	d37be03f67ea33f072f3ea1fcf094e2848ab6f3984f085f348c3c1e254963680	retained	Table S14 or Figure 4 input
+analysis/jmcc_recheck/rv4_descriptive.tsv	132	9412532947b6864c50c7cba1c4c42c49448642f0e892ad33b949a1b2b5a8922d	retained	Figure S10 or S11
+analysis/jmcc_recheck/rv4_participants.tsv	756	354b44b72063c418e8a6fdabfe0127877f492282b1ff3fadcf15ef11464a29fd	retained	Table S14 or Figure 4 input
+analysis/jmcc_recheck/rv4_summary.tsv	384	9f8c722ca84efd451f30f2f4df01a56708cccce30e5bc58c15797b5571cd22c7	retained	Table S14 or Figure 4 input
+analysis/jmcc_revision9/fig4/check.R	4219	0901926ee03b3c4bb760a3817e46a9e6d2753718a9049c9c67c08892055779a5	added	Figure 4
+analysis/jmcc_revision9/fig4/contract.md	2126	6c27d4635e206ca91b91f77c42e10e6057562472006bbaa6d3f450e3db6978db	added	Figure 4
+analysis/jmcc_revision9/fig4/en.md	993	d4e162dd5326e4f9fa47b1a8a1632d4ba2fc7363387f1cbf537622da1dd671e2	added	Figure 4
+analysis/jmcc_revision9/fig4/fig4.R	9401	22bb94d7ee26aee35c80337610a8dafea6d2e901bbe337ee75323384bc6685dd	added	Figure 4
+analysis/jmcc_revision9/fig4/inputs.sha256	930	4348de978d518dada175a01b2f00523f7c73c38b3ff62e12a382c782d21eddb9	added	Figure 4
+analysis/jmcc_revision9/fig6/check.R	5229	85b28838cb450f459d2252fc59e297487e0622cc95e4129cd1f47c0eba5152c8	added	Figure 6
+analysis/jmcc_revision9/fig6/contract.md	2640	2662f8445287657799ff8d763dbe79861f12312c1e632fecd2757b7bbca48110	added	Figure 6
+analysis/jmcc_revision9/fig6/en.md	1103	62d2907635298645f6abd4321c46defadc17bb9a232b4359b1367424cd03c8af	added	Figure 6
+analysis/jmcc_revision9/fig6/extract.R	2147	ad8d8e650ed4bd2cd8f9dca113393f83ba1ee08202da6979082ebf151b424df0	added	Figure 6
+analysis/jmcc_revision9/fig6/input/hearts.tsv	1036	fb8f83e14b0fbc130669c230f1b2d6420a1e850b61c5fa191db9894545a85617	added	Figure 6 portable input
+analysis/jmcc_revision9/fig6/input/ko.tsv	1167	67f4015c78bcabf999a0f812091e1114beb8188d5cb26a5aba1a01067bb265bc	added	Figure 6 portable input
+analysis/jmcc_revision9/fig6/input/ko_check.tsv	84	49ce1dafb2601570344105ad43d44a8a6f8a7a6f7ce9687f2373c0be35614890	added	Figure 6 portable input
+analysis/jmcc_revision9/fig6/input/oe.tsv	489	e6a25e1e087299773d06d4c8e5e33b4a05b8ea0636089387336cee96965cd0d3	added	Figure 6 portable input
+analysis/jmcc_revision9/fig6/input/pathways.tsv	1291	12903f3df4975ab1ffca3120d4b9a0ccaa29e7e83f79941f1403b984c87a993c	added	Figure 6 portable input
+analysis/jmcc_revision9/fig6/input/sources.tsv	727	edbdd1e070108f14e39e74f0b6bb437e0cb879d0764e01c4e2feb01ee4d159ca	added	Figure 6 portable input
+analysis/jmcc_revision9/fig6/input/tests.tsv	662	492118c1b7ea6b4b9012aafbe9bcc9693d44aeaf01faeac09c95076aa2e4781d	added	Figure 6 portable input
+analysis/jmcc_revision9/fig6/plot.R	9862	81f2603ef7214240729644564bc63048cbaabbb3cf87ec5d63970f8da349064e	added	Figure 6
+analysis/jmcc_revision9/fig6/session.txt	578	fd437a963249d2436fae1d788f6900052b7e426a93e14e22c3636e982547907a	added	Figure 6
+analysis/jmcc_revision9/other/S10_en.md	1107	923b46beffea3bbc3ffe282865bfaa38fbd7b99fe739e09e6e3aaca6ec8defce	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/other/S11_en.md	843	0513ac2ae3055dbae86942c638ab26b09059116ef2318c354d1aa6aaefdc196f	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/other/adult.R	6422	f29e612c91a842755ba3e0f902c2556d78b67f13c3755e11a2c6d64653577709	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/other/check.R	1128	09c0215beb689de2872e69b887527efcf7814cff87a1bf04b3775fe65802e890	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/other/contract.md	1652	b600a63051866f72b16c5ca81d0f6c227aaaf5d0575eafe67645bde3c962c3df	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/other/overview.R	4167	5cc50dad2b16e41db6f18cf150f8bfcc854fd5ab66f9ee790376e7a44bb9972c	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/other/supp.R	4149	16b508a872b63acf9abe0261b6aea4da435d9e6c7488066ecf39ea69ac3f0bd7	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/other/theme.R	2895	5c8ebebdbe1e6289994f2e5282610e956aac50e2aec3385d1faaed280fdca4e9	added	Figures 1, 5, S10 and S11
+analysis/jmcc_revision9/stats/correlations.tsv	393	d0be24dd1e4e7c0be07b49d6bf033c387ee895ad875d64dd47943312e043911d	added	Table S14 and Figures 1, 4
+analysis/jmcc_revision9/stats/digests.sha256	219	b2e322ac390a1f73e8a44af10058fdba8000d73674f6c78da3cfeac95233689a	added	Table S14 and Figures 1, 4
+analysis/jmcc_revision9/stats/inputs.sha256	298	c86d1f8f7f688081ed69154602419ea0b8c1077b5774b42f84d306479277b375	added	Table S14 and Figures 1, 4
+analysis/jmcc_revision9/stats/patients.R	2999	13c67e41919c8a6352c5a7ecf77421a333480a5cde520f5a10d2d0b9432acc0c	added	Table S14 and Figures 1, 4
+analysis/jmcc_revision9/stats/plan.md	2474	c6049165c380555dc057e84ba3550e13b16dd08a1ecab5895d64bacde0c005dc	added	Table S14 and Figures 1, 4
+analysis/jmcc_revision9/stats/tests.tsv	248	ccb719f7fe1012f6b3b36c6c7aa4fa1e9c2c4f26e02fcbe644bc2182cf35da04	added	Table S14 and Figures 1, 4
+analysis/jmcc_revision9/stats/verify/verify.py	6797	fcdf4705bc0a1e92ac7b0bca5c6ff916ed300bfa9673fbab22dc54741e1b726a	added	Table S14 and Figures 1, 4
+data/processed/GSE219101_AAV_CTRP9.tsv	846586	b5a59d11b4882ad5524f7b073cbdd3ec33c7a7aea3e61e16c1e025d8b4f1f107	retained	Figure 6 overexpression source
+data/processed/GSE219101_WT_vs_KO.tsv	327	2ceb951c340cc2144e4ea3aa7305fa5ae0c93d15f62ea9610d4538d5e40620a1	retained	Figure 6 archived subset from original KO table

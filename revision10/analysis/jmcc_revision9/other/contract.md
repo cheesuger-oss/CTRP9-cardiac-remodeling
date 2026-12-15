@@ -1,0 +1,8 @@
+# Scientific design decisions | Revision 9
+
+SciPilot and Nature figure planning, R only, direct measurements and traceable model outputs. At 180 mm use 7–9 pt Arial and editable text in SVG and PDF. Full margins, minimum 5 pt, LZW TIFF and PNG at 600 dpi. R version and packages recorded. No additional significance tests. Do not hide high-leverage patients or suppress null estimates. The schematic uses only vector geometry and text. The biological evidence remains in the plotted observations.
+
+- S10. Existing two forest plots keep their units (788-gene slopes and RV minus LV correlations), 11 single-nucleus participants use a count plot with CPM annotated. Negative and positive enrichment estimates share zero. Fix the labels and preserve values, model order, CI and adjusted P labels.
+- S11. Move prior main 4a and c to a single supplementary pair. Module membership on one side, individual 788-gene score on the other. Label 30 specimens and 26 people. Distinguish 313 observations and module selection from the 11-gene analysis.
+- 5. Retain the original individual distributions and regression in adults. Differentiate cohorts including donors from patients alone. Show the range from the existing 105 omission estimates, keep the influential observation in the full model. The interval plot refers to adjusted analyses using different covariates and is not a meta-analysis.
+- 1. Draw the analysis design as vector text and linework. Display the common 11-gene comparison and the two patient estimates centrally, separate adult transplant check and model evidence. Color encodes only categories, no inferred time sequence or causal paths.

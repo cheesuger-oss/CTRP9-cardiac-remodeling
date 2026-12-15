@@ -1,0 +1,20 @@
+{
+  "input_sha256": {
+    "data/raw/GSE36761_transcript_expression_levels_normalized.txt.gz": "ac424c89f081a189400cde331e93a694071bb1c7372e6416995a65a9ce6bec57",
+    "data/raw/GSE36761_gene_expression_levels_normalized.txt.gz": "f4617ae2079e93c342db7b12e574f9e6edb984bca9a692662708b75cf15a85ca",
+    "data/processed/mapping_human_ensg_symbol.tsv": "53c04552301bb9152fa668f21e86a60dc4a029ab6e2732d2a3f4603e1186b6ea",
+    "data/processed/GSE36761_C1QTNF9_transcript_sum.tsv": "4445c8a8487ee208cc6632f57d7a48603a5cf4e4e2f6804769c4cd9abd7ce3c1",
+    "data/processed/GSE36761_log2_matrix.tsv": "8abd5d437886a9997d1dbc6b7629ffe5506e0903d778afc3d2a43627602128f8",
+    "analysis/GSE36761_sample_provenance_corrected.tsv": "e7f3043620a12cf9909eea78c659a2ca7f1941869b0916e00775abb7cf5b3b54",
+    "analysis/GSE36761_RV_only_C1QTNF9.tsv": "5b97f97d9d651b4844bc67ff73f77ddebcccec9c3617dea688b3b9cc51c0480d",
+    "analysis/GSE36761_RV_only_limma.tsv": "c03ae58cdfc0b25a7306fce1887c5ac32ad678c994dfc842278c1334ad303bd1"
+  },
+  "correlation_between_log2_estimates_descriptive": {
+    "all_30": 0.9962480059673383,
+    "rv_26": 0.9954092997726794
+  },
+  "transform": "log2(normalized expression + 1)",
+  "bootstrap": "20000 percentile, sample within group; NumPy default_rng(20260823) reset for each definition",
+  "welch_multiplicity": "one two-sided focused test for each alternative measurement; nominal P",
+  "limma_multiplicity": "separate BH across 19662 input rows in each branch"
+}

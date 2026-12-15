@@ -1,0 +1,40 @@
+library(fgsea)
+set.seed(914)
+out="analysis/ecm_followup"
+read=function(path) read.delim(path,check.names=FALSE)
+map=read("analysis/new_figure_feasibility/signature_fgsea/ensembl116_mouse_human_one2one.tsv")
+map=subset(map,!duplicated(mouse_key)&!duplicated(mouse_key,fromLast=TRUE)&!duplicated(other_key)&!duplicated(other_key,fromLast=TRUE))
+sets=c(gmtPathways(file.path(out,"c2.gmt")),gmtPathways(file.path(out,"naba.gmt")))
+sets=sets[c("REACTOME_EXTRACELLULAR_MATRIX_ORGANIZATION","REACTOME_COLLAGEN_FORMATION","KEGG_ECM_RECEPTOR_INTERACTION","KEGG_FOCAL_ADHESION","KEGG_TGF_BETA_SIGNALING_PATHWAY","NABA_MATRISOME")]
+library(limma)
+out="analysis/ecm_specificity"
+saveT=function(x,k)write.table(x,file.path(out,paste0(k,".tsv")),sep="\t",quote=FALSE,row.names=FALSE)
+x=as.matrix(read.delim(file.path(out,"mouse.tsv"),row.names=1,check.names=FALSE))
+g=as.numeric(grepl("^CTRP9_",colnames(x)))
+stopifnot(all(g==c(rep(1,4),rep(0,3))))
+d=model.matrix(~g)
+fit=eBayes(lmFit(x,d),trend=TRUE)
+tt=topTable(fit,coef=2,n=Inf,sort.by="none",confint=TRUE)
+saveT(data.frame(gene=rownames(tt),tt),"OE")
+rownames(x)=map$other_key[match(rownames(x),map$mouse_key)]
+x=x[!is.na(rownames(x))&rownames(x)!="C1QTNF9",]
+ix=ids2indices(sets,rownames(x))
+stopifnot(length(ix)==6)
+a=camera(x,ix,d,inter.gene.cor=NA,sort=FALSE)
+b=fry(x,ix,d,sort="none")
+z=t(scale(t(x)))
+s=sapply(ix,function(i)colMeans(z[i,,drop=FALSE]))
+saveT(data.frame(mouse=rownames(s),s),"individual")
+run=function(k){
+ v=s[,k];u=v[g==1];w=v[g==0]
+ delta=function(i)mean(v[i])-mean(v[-i])
+ null=combn(7,4,delta);obs=delta(1:4)
+ loo=sapply(1:7,function(i)mean(v[g==1&1:7!=i])-mean(v[g==0&1:7!=i]))
+ ci=t.test(u,w)$conf.int
+ data.frame(set=k,n=length(ix[[k]]),OE=mean(u),Luc=mean(w),diff=obs,lo=ci[1],hi=ci[2],hedges=obs/sqrt((3*var(u)+2*var(w))/5)*gamma(2.5)/sqrt(2.5)/gamma(2),exact=mean(abs(null)>=abs(obs)-1e-12),camera=a[k,"PValue"],fry=b[k,"PValue"],t(loo),check.names=FALSE)
+}
+r=do.call(rbind,lapply(names(ix),run))
+names(r)[12:18]=paste0("omit_",colnames(x))
+for(k in c("exact","camera","fry"))r[[paste0(k,"BH")]]=p.adjust(r[[k]],"BH")
+saveT(r,"animal")
+print(dim(x));print(round(r[,c(2,5:11,19:21)],5)); print(apply(r[,12:18],1,range))

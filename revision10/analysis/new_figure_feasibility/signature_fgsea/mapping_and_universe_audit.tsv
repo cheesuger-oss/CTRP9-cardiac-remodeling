@@ -1,0 +1,7 @@
+dataset	native_tested_genes	mapped_ranked_genes	signature_total	signature_mapped	mapping_release
+MCT rat RV	37383	11238	67	29	Ensembl 116 (June 2026 archive)
+PAB rat RV	28938	12502	67	35	Ensembl 116 (June 2026 archive)
+TOF human RV	19662	14584	67	50	Ensembl 116 (June 2026 archive)
+pRV vs NF human RV	19428	14592	67	51	Ensembl 116 (June 2026 archive)
+RVF vs NF human RV	19428	14592	67	51	Ensembl 116 (June 2026 archive)
+RVF vs pRV human RV	19428	14592	67	51	Ensembl 116 (June 2026 archive)

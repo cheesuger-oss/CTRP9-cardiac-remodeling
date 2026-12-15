@@ -1,0 +1,13 @@
+gene	role	RVF_vs_pRV	RVF_vs_NF	pRV_vs_NF	on_beta_nonconvergence_list
+ADAMTSL1	shared	1	1	1	False
+BRINP1	shared	1	1	1	False
+FMOD	shared	1	1	1	False
+FNDC1	shared	1	1	1	False
+GLYATL2	shared	1	1	1	False
+HTR2A	shared	1	1	1	False
+LAMP5	shared	1	1	1	False
+PHLDA1	shared	1	1	1	False
+SEZ6L	shared	1	1	1	False
+SFRP4	shared	1	1	1	False
+XG	shared	1	1	1	False
+C1QTNF9	target	1	1	1	False

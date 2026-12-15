@@ -1,0 +1,4 @@
+test	method	statistic	df1	df2	P	Holm
+LV_patients	partial Pearson t	-0.299080126228885	NA	174	0.765235825003961	1
+TOF	Pearson t	-0.226480200440799	NA	20	0.823126631591575	1
+LV_slope_interaction	HC3 Wald F	0.962375445124964	2	307	0.383133737537399	1

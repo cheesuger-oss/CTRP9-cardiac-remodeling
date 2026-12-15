@@ -1,0 +1,13 @@
+# Figure 4 · revision 10 · 2026-12-15
+
+## SciPilot design before plotting
+
+The panels ask whether greater mean expression of shared genes across diagnoses corresponds to higher C1QTNF9 in the same patients. A positive pooled left ventricular correlation attenuates on centering within diagnosis. The patient-specific estimates describe the magnitude and uncertainty of this linear association. Their intervals include zero. This figure does not test equivalence or a change in ventricular function.
+
+The existing quantitative grid is retained. The two scatterplots of the same 313 people form the central comparison. SciPilot profiling of the score, gene annotation, and two cohort tables showed complete plotted data. Shared-score values span −1.23 to 2.72 in the LV cohort and −1.14 to 1.56 in the RV cohort. No extreme value is dropped. The RV comparison has only four donors. Showing individual points preserves the observed distribution where mean-only bars would hide variability. The annotated tile matrix retains every signed value and is easier to inspect by gene than a series of 33 bars.
+
+- a. Show 26 people with RV tissue only. State that the original network included both RV and LV tissue. Display the mean and the archived bootstrap interval for the mean difference with individual scores. Adults and children differ in age as well as diagnosis.
+- b. Identify the full TOF ME4 and LV module 3 sizes and the shared set. The 11 genes were found within the 3,690-gene network intersection. Display 33 disease-minus-donor mean log2 differences in a matrix centered at zero. A separate NABA column with Yes and No identifies the four matrisome members. No asterisks or gene-wise tests. NABA membership has no role in the numeric color scale.
+- c and d. Keep original ranges, symbols, diagnosis labels and fitted lines in the pooled and centered panels. Each heart appears once per view.
+- e and f. Keep the scores fixed across samples. Compare the existing etiology-centered LV patient correlation and unadjusted TOF patient correlation with their separate 95% intervals. No between-chamber inference. All fits show observed ranges only.
+- Production. Use R 4.4.3 for all drawing, review renders and export. Preserve the 180 mm square, 600 dpi PNG and TIFF, SVG and PDF with actual text, lowercase panel tags and Arial body text of at least 6.8 pt. Inspect color and grayscale PNG previews before export and check text positions, n, estimates, NABA labels, point counts and source hashes. Use the existing study convention of the other five main figures. Input paths and checksums are in inputs.sha256.

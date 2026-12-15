@@ -1,0 +1,80 @@
+{
+  "controls": [
+    "NH-02",
+    "NH-04",
+    "NH-06",
+    "NH-08"
+  ],
+  "baseline_cases": [
+    "TOF-01",
+    "TOF-02",
+    "TOF-03",
+    "TOF-04",
+    "TOF-05",
+    "TOF-06",
+    "TOF-07",
+    "TOF-08",
+    "TOF-09",
+    "TOF-10",
+    "TOF-11",
+    "TOF-12",
+    "TOF-13",
+    "TOF-14",
+    "TOF-15",
+    "TOF-16",
+    "TOF-17",
+    "TOF-18",
+    "TOF-19",
+    "TOF-20",
+    "TOF-21",
+    "TOF-22"
+  ],
+  "excluded_sample": "TOF-09",
+  "miRNAs_tested_each": 626,
+  "fixed_DE_mRNAs": 869,
+  "eligible_pairs_all": 275,
+  "eligible_pairs_omit09": 267,
+  "eligible_pairs_in_both": 267,
+  "miRNA_status": {
+    "neither": 459,
+    "retained": 148,
+    "lost": 16,
+    "gained": 3
+  },
+  "edge_status": {
+    "neither": 258,
+    "retained": 12,
+    "gained": 5
+  },
+  "miRNA_effect_direction_changed": 13,
+  "retained_miRNA_direction_changed": 0,
+  "miRNA_effect_spearman": 0.9931612815301134,
+  "miRNA_effect_pearson": 0.9973556006831983,
+  "significant_miRNAs_by_direction": {
+    "all": {
+      "higher": 156,
+      "lower": 8
+    },
+    "omit09": {
+      "higher": 140,
+      "lower": 11
+    }
+  },
+  "input_sha256": {
+    "data/processed/GSE36759_mirna_log2_matrix.tsv": "edfba564979051a388b1fbfc28fae50fa2a920e60de8c82bb8902e1461400227",
+    "data/processed/GSE36761_log2_matrix.tsv": "8abd5d437886a9997d1dbc6b7629ffe5506e0903d778afc3d2a43627602128f8",
+    "analysis/GSE36761_RV_only_limma.tsv": "c03ae58cdfc0b25a7306fce1887c5ac32ad678c994dfc842278c1334ad303bd1",
+    "analysis/GSE36761_sample_provenance_corrected.tsv": "e7f3043620a12cf9909eea78c659a2ca7f1941869b0916e00775abb7cf5b3b54",
+    "analysis/TargetScanHuman_7.2_default_context_predictions.zip": "24f9c6dc83a75da5b28839c26d3e77c37040f4af3ffac78d7d033d86b86faa80",
+    "analysis/GSE36759_RV_only_mirna_DE.tsv": "5145b48eff4b73c415a3725716380b3f8b6e636ff4be56904e612ea2f5790228",
+    "analysis/GSE36761_RV_only_candidate_network_all.tsv": "2eb963032f80026720e53240e920ef5b1a79aa62ce19c6b691480aaec70b2f77",
+    "analysis/GSE36761_RV_only_candidate_network_edges.tsv": "717e1cb17af9884f63dad83e5063aa73404fc5df3b111fc98457b8b8835047bc"
+  },
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "statsmodels": "0.14.6"
+  }
+}

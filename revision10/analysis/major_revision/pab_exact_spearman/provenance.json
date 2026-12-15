@@ -1,0 +1,17 @@
+{
+  "accession": "GSE210180",
+  "samples": [
+    "P21_Sham_1",
+    "P21_Sham_2",
+    "P21_Sham_3",
+    "P21_PAB_1",
+    "P21_PAB_2",
+    "P21_PAB_3"
+  ],
+  "inference": "Pooled association; the six independent animal labels for C1qtnf9 ranks are permuted across all animals, including the identity, holding the ten marker vectors fixed. Exact P is the inclusive absolute tail; BH across ten markers. No random seed or Monte Carlo approximation.",
+  "frozen_inputs_and_original_table": {
+    "data/processed/GSE210180_log2fpkm_matrix.tsv": "abfb8fb4f94eef6fb28aeffdd0f213412e9bea0e3a6e08e6d72c4f98cd72aae3",
+    "data/processed/GSE210180_metadata.tsv": "cb02e225173ef0eabb63bf8a3c815fd0e1a449e3a5397f3f2ac4c41ff3fe03aa",
+    "analysis/correlation_multiplicity.tsv": "98306875ce6f6396938ce728136c9988285b0fd734c75f5bc3aecc336ded4f9a"
+  }
+}

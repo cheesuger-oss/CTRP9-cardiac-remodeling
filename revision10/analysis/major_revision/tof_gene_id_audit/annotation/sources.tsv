@@ -1,0 +1,6 @@
+input	full_source_bytes	full_source_sha256	source_url
+gtf.gz	10506688	e8c8429741fe23f453e476f2d698d9eae3ae747a3d36d3cb372aa21f5ac07066	https://ftp.ensembl.org/pub/release-54/gtf/homo_sapiens/Homo_sapiens.NCBI36.54.gtf.gz
+ensGene.txt.gz	3689869	ffe9a9cd3336f93fd1c2ccba592b92a5df7b7050d088d9e434018ed1a663a0ec	https://hgdownload.soe.ucsc.edu/goldenPath/hg18/database/ensGene.txt.gz
+ensemblToGeneName.txt.gz	415831	991557d5c992ed8ecd63d66f4f4afdd16e7159cf45cb170dbab0bf0bde6fe184	https://hgdownload.soe.ucsc.edu/goldenPath/hg18/database/ensemblToGeneName.txt.gz
+ENST00000332018.json	433	07313af535bd92fa2473bbd2f06faa14c228ef6345374a3ecb7cf6f03d5ef609	https://rest.ensembl.org/lookup/id/ENST00000332018?content-type=application/json
+ENST00000382071.json	406	7cf65420e5f961ee6722087280acc7f247076f2f65f5eec84af0c58800f24b24	https://rest.ensembl.org/lookup/id/ENST00000382071?content-type=application/json

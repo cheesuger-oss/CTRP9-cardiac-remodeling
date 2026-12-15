@@ -1,8 +1,27 @@
-# C1QTNF9/CTRP9 and context-dependent cardiac remodeling
+# Myocardial C1QTNF9 and matrix-related gene expression
 
-This repository contains the analysis code, shareable derived data, source tables and vector figures supporting the public-data study of C1QTNF9/CTRP9 across right-ventricular pressure overload, tetralogy of Fallot and terminal left-ventricular failure.
+## Current analysis files · v0.2.0
 
-The principal conclusion is deliberately bounded: CTRP9 is associated with cardiac remodeling, while myocardial C1QTNF9 expression varies by disease context. The repository does not claim a validated clinical biomarker, a universal mechanism or therapeutic efficacy.
+Start with [the revision 10 guide](revision10/00_README_revision10.md). The [source index](revision10/SOURCE_INDEX_revision10.tsv) documents the files. The [release](https://github.com/cheesuger-oss/CTRP9-cardiac-remodeling/releases/tag/v0.2.0) provides the same 316 files as a stand-alone ZIP. Unpack it in a clean directory. Do not merge it into the repository root. Some small extracts intentionally share file names with more complete inputs in the earlier analysis.
+
+The study compares group differences with relationships among patients. Use the 11 genes shared by the two matrix-enriched modules for the patient-level analysis. The 788-gene left ventricular score and the separate 282-gene reference address different questions.
+
+To verify a full checkout of tag v0.2.0, run the following before generating any outputs.
+
+    python3 -B scripts/build_release_manifest.py --verify
+    (cd revision10 && shasum -a 256 -c SHA256SUMS_revision10)
+
+For figure scripts, work inside revision10 following the guide there. For the additional graphical abstract use [these instructions](graphical_abstract/README.md). All tests and expression estimates are based on public datasets. Some derived tables retain public study sample identifiers. This project also uses [GSE345645](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345645). See the individual input records for details.
+
+## Licensing and provenance
+
+Original project code is under MIT. Original derived tables and documentation are under CC BY 4.0. Upstream data, annotations, gene sets and third-party software retain their respective terms. This includes GEO, GTEx, Ensembl, Reactome and TargetScan. The bundled MCP-counter code retains its original GPL-3 license and attribution. See [data license](DATA_LICENSE.md), [upstream sources](THIRD_PARTY_DATA.md) and [MCP-counter provenance](revision10/analysis/major_revision/mcp_counter_check/README.md).
+
+OpenAI Codex assisted with scripting, analysis checks, visualization and text preparation. The R illustration uses programmatically defined paths and archived study estimates.
+
+## Earlier workflows · v0.1.0
+
+The top-level folders below contain the original analysis and figure versions. The [v0.1.0 snapshot](https://github.com/cheesuger-oss/CTRP9-cardiac-remodeling/tree/v0.1.0) remains available. Use the revision 10 directory above for updated estimates, source files and Figure 4.
 
 ## Contents
 
@@ -44,26 +63,4 @@ Run commands from the repository root:
 ```
 
 The ceRNA and chamber-matched sensitivity workflows require the versioned TargetScan 7.2 input described in `THIRD_PARTY_DATA.md`. Large GSE345646 H5AD intermediates must be reconstructed from GEO with scripts 18–22; donor-level outputs required to inspect the reported statistics are included.
-
-## Integrity
-
-`release_manifest.json` records SHA-256 hashes and sizes for every archived file except the manifest itself. Verify it with:
-
-```bash
-.venv/bin/python scripts/build_release_manifest.py --verify
-```
-
-The manuscript project used a separate frozen-data gate; immediately before this release it returned `RESULT: 12 passed, 0 failed` for all 45 locked project inputs.
-
-## Licensing
-
-Code is released under the MIT License. Original derived tables and documentation are released under CC BY 4.0. Third-party source files remain governed by their source terms and are not relicensed; see `DATA_LICENSE.md` and `THIRD_PARTY_DATA.md`.
-
-## AI-assisted preparation
-
-OpenAI Codex assisted with language translation, computer programming, preparation of graphical illustrations and data visualizations, language editing and formatting. The authors reviewed and reran AI-assisted code using the specified source data, checked figures against the underlying results, and retain full responsibility. Generative AI was not used to fabricate scientific data, statistical results or experimental images.
-
-## Archival status
-
-This is release candidate `v0.1.0`. A Zenodo DOI should be minted from the final GitHub release only after the complete author/creator metadata have been confirmed.
 

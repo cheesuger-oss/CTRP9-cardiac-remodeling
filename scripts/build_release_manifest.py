@@ -49,7 +49,7 @@ def main() -> int:
         ok = stored["files"] == current
         print(f"RESULT: {'PASS' if ok else 'FAIL'} ({len(current)} files)")
         return 0 if ok else 1
-    payload = {"release": "v0.1.0", "files": current}
+    payload = {"release": "v0.2.0", "files": current}
     MANIFEST.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print(f"WROTE {MANIFEST} ({len(current)} files)")
     return 0

@@ -1,0 +1,47 @@
+{
+  "project": "GSE345645 adult shared score, post hoc",
+  "correction": "holm",
+  "comparisons_run": 3,
+  "comparisons_reported": 3,
+  "claims": [
+    {
+      "claim_id": "target_slope_per_score",
+      "text": "Exploratory estimate, HC3",
+      "effect_size": 1.095805551796,
+      "effect_kind": "log2 expression per score unit",
+      "n": 105,
+      "p": 0.1657934943191,
+      "q_fdr": 0.3315869886382,
+      "ci95": [
+        -0.4632786325226,
+        2.654889736114
+      ]
+    },
+    {
+      "claim_id": "RVF_minus_pRV",
+      "text": "Exploratory estimate, HC3",
+      "effect_size": 0.01770460565235,
+      "effect_kind": "adjusted score difference",
+      "n": 133,
+      "p": 0.8888496954281,
+      "q_fdr": 0.8888496954281,
+      "ci95": [
+        -0.2327820473644,
+        0.2681912586691
+      ]
+    },
+    {
+      "claim_id": "pRV_minus_NF",
+      "text": "Exploratory estimate, HC3",
+      "effect_size": 1.306171555921,
+      "effect_kind": "adjusted score difference",
+      "n": 133,
+      "p": 2.058059167933e-12,
+      "q_fdr": 6.174177503799e-12,
+      "ci95": [
+        0.9797139015004,
+        1.632629210341
+      ]
+    }
+  ]
+}

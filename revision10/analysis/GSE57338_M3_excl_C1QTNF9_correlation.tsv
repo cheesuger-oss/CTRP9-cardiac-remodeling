@@ -1,0 +1,2 @@
+n	module_predictor_genes	pc1_variance_explained	pearson_r	ci_low	ci_high	p_raw	multiple_comparison_correction
+313	788	0.307107506461012	0.3738654468446317	0.27437662471086005	0.46543544067342846	8.06275830976619e-12	none (one pre-specified correlation)
